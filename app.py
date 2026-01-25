@@ -6,7 +6,7 @@ from llm_client import llm_answer
 load_dotenv()
 
 st.set_page_config(page_title="AI Study Buddy", layout="wide")
-st.title("Drona - AI Study Buddy")
+st.title("AI Study Buddy")
 st.markdown("---")
 
 # Session Profile
@@ -156,3 +156,4 @@ Answer:
 # Footer section
 st.markdown("---")
 st.markdown("Developed by Sahil Jaiswal | Powered by Hugging Face LLMs")
+
